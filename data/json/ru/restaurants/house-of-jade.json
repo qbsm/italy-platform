@@ -1,0 +1,80 @@
+{
+  "metaDescription": "House of Jade — ресторан-партнёр экосистемы «Итали»: азиатская закусочная и бар на каждый день на улице Некрасова, 37/20 в центре Петербурга.",
+  "slug": "house-of-jade",
+  "visible": true,
+  "restaurant": {
+    "@type": "Restaurant",
+    "venueId": 46,
+    "name": "House of Jade",
+    "telephone": {
+      "title": "+7 (981) 003-37-20",
+      "href": "tel:+79810033720"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Некрасова, 37/20",
+      "addressLocality": "Санкт-Петербург",
+      "addressRegion": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "openingHours": [
+      {
+        "days": "Пн-Вс",
+        "hours": "12:00–00:00"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "59.938531",
+      "longitude": "30.362958"
+    },
+    "hasMap": "https://yandex.ru/maps/?pt=30.362958,59.938531&z=17&l=map",
+    "servesCuisine": ["Азиатская"]
+  },
+  "desc": {
+    "short": "Ресторан-партнёр: азиатская кухня и бар",
+    "full": "За вывеской «Нефритовый дом» скрывается бойкая закусочная на каждый день и бар с демократичной и непринуждённой атмосферой.",
+    "blocks": [
+      {
+        "heading": "Нефритовый дом",
+        "text": [
+          "За вывеской «Нефритовый дом», отсылающей к роскошным ориентальным ресторанам, скрывается бойкая закусочная на каждый день и бар с демократичной и непринуждённой атмосферой. Азиатской здесь остаётся только еда. Авторы проекта — команда EZO Izakaya и Giallo — целенаправленно ушли от стереотипов и «лубочности» как в интерьере, так и в меню."
+        ]
+      },
+      {
+        "heading": "Где находится",
+        "text": [
+          "Адрес — улица Некрасова, 37/20, в центре Петербурга."
+        ]
+      }
+    ]
+  },
+  "loyalty": false,
+  "tags": [],
+  "covers": [
+    {
+      "src": "data/img/restaurants/house-of-jade/covers/raw/1.jpg",
+      "alt": "House of Jade — атмосфера ресторана"
+    }
+  ],
+  "logos": [
+    {
+      "src": "data/img/restaurants/house-of-jade/logos/logo-color-1.svg",
+      "alt": "House of Jade светлый лого",
+      "height": "4.0rem"
+    },
+    {
+      "src": "data/img/restaurants/house-of-jade/logos/logo-color-2.svg",
+      "alt": "House of Jade чёрный лого",
+      "height": "4.0rem"
+    }
+  ],
+  "metaTitle": "House of Jade — азиатский ресторан на улице Некрасова, СПб",
+  "gallery": [
+    {
+      "src": "data/img/restaurants/house-of-jade/covers/raw/1.jpg",
+      "alt": "House of Jade, Санкт-Петербург",
+      "span": 12
+    }
+  ]
+}

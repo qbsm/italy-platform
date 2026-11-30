@@ -316,7 +316,7 @@
   },
   {
     "from": "/giallo",
-    "to": "/restaurants",
+    "to": "/restaurants/giallo",
     "status": 301
   }
 ]

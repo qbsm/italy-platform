@@ -1,0 +1,88 @@
+{
+  "metaDescription": "Giallo — ресторан-партнёр экосистемы «Итали» в центре Петербурга: итальянское меню, первая в городе ресторанная коллекция винила и атмосфера Милана 60–70-х. Улица Восстания, 16.",
+  "slug": "giallo",
+  "visible": true,
+  "restaurant": {
+    "@type": "Restaurant",
+    "venueId": 47,
+    "name": "Giallo",
+    "telephone": {
+      "title": "+7 (981) 137-66-77",
+      "href": "tel:+79811376677"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Восстания, 16",
+      "addressLocality": "Санкт-Петербург",
+      "addressRegion": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "openingHours": [
+      {
+        "days": "Пн-Чт",
+        "hours": "12:00–00:00"
+      },
+      {
+        "days": "Пт-Сб",
+        "hours": "12:00–02:00"
+      },
+      {
+        "days": "Вс",
+        "hours": "12:00–00:00"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "59.936773",
+      "longitude": "30.359958"
+    },
+    "hasMap": "https://yandex.ru/maps/?pt=30.359958,59.936773&z=17&l=map",
+    "servesCuisine": ["Итальянская"]
+  },
+  "desc": {
+    "short": "Ресторан-партнёр: итальянская кухня и винил",
+    "full": "Итальянское меню, первая в городе ресторанная коллекция винила и ностальгическая атмосфера Милана 60–70-х — в самом сердце Петербурга.",
+    "blocks": [
+      {
+        "heading": "Итальянское меню и винил",
+        "text": [
+          "Меню Giallo выстроено на балансе между знакомыми позициями и жемчужинами региональных итальянских кухонь. Здесь собрана первая в городе ресторанная коллекция винила с ультраселективной подборкой пластинок и ностальгическая атмосфера Милана 60–70-х."
+        ]
+      },
+      {
+        "heading": "Где находится",
+        "text": [
+          "Адрес — улица Восстания, 16, в центре Петербурга."
+        ]
+      }
+    ]
+  },
+  "loyalty": false,
+  "tags": [],
+  "covers": [
+    {
+      "src": "data/img/restaurants/giallo/covers/raw/1.jpg",
+      "alt": "Giallo — атмосфера ресторана"
+    }
+  ],
+  "logos": [
+    {
+      "src": "data/img/restaurants/giallo/logos/logo-color-1.svg",
+      "alt": "Giallo светлый лого",
+      "height": "5.2rem"
+    },
+    {
+      "src": "data/img/restaurants/giallo/logos/logo-color-2.svg",
+      "alt": "Giallo чёрный лого",
+      "height": "5.2rem"
+    }
+  ],
+  "metaTitle": "Giallo — итальянский ресторан на улице Восстания, СПб",
+  "gallery": [
+    {
+      "src": "data/img/restaurants/giallo/covers/raw/1.jpg",
+      "alt": "Giallo, Санкт-Петербург",
+      "span": 12
+    }
+  ]
+}

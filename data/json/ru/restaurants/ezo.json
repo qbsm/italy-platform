@@ -1,0 +1,92 @@
+{
+  "metaDescription": "EZO Izakaya — ресторан-партнёр экосистемы «Итали»: японская изакая в центре Петербурга, Волынский переулок, 8. Гёдза, рамен, суши и роллы.",
+  "slug": "ezo",
+  "visible": true,
+  "restaurant": {
+    "@type": "Restaurant",
+    "name": "EZO Izakaya",
+    "telephone": {
+      "title": "+7 (999) 135-40-35",
+      "href": "tel:+79991354035"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Волынский переулок, 8",
+      "addressLocality": "Санкт-Петербург",
+      "addressRegion": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "openingHours": [
+      {
+        "days": "Пн-Чт",
+        "hours": "12:00–00:00"
+      },
+      {
+        "days": "Пт-Сб",
+        "hours": "12:00–02:00"
+      },
+      {
+        "days": "Вс",
+        "hours": "12:00–00:00"
+      }
+    ],
+    "hasMap": "https://yandex.ru/maps/org/ezo_izakaya/24181923986",
+    "servesCuisine": ["Японская"],
+    "menuLink": "https://ezoizakaya.ru"
+  },
+  "desc": {
+    "short": "Ресторан-партнёр: японская изакая",
+    "full": "Японская изакая в центре Петербурга: гёдза, супы и рамен, роллы и суши, лапша и рис — и бар с напитками к японской кухне.",
+    "blocks": [
+      {
+        "heading": "Изакая в центре города",
+        "text": [
+          "EZO Izakaya — японская закусочная-бар: холодные и горячие закуски, гёдза, супы и рамен, роллы и суши, лапша и рис, десерты и напитки. Доставка работает по центру Петербурга каждый день с 12:00 до 00:00, заказ можно оформить на сайте ресторана."
+        ]
+      },
+      {
+        "heading": "Где находится",
+        "text": [
+          "Адрес — Волынский переулок, 8, в центре Петербурга."
+        ]
+      }
+    ]
+  },
+  "loyalty": false,
+  "tags": [],
+  "covers": [
+    {
+      "src": "data/img/restaurants/ezo/covers/raw/1.jpg",
+      "alt": "EZO Izakaya — зал ресторана"
+    },
+    {
+      "src": "data/img/restaurants/ezo/covers/raw/2.jpg",
+      "alt": "EZO Izakaya — интерьер ресторана"
+    }
+  ],
+  "logos": [
+    {
+      "src": "data/img/restaurants/ezo/logos/logo-color-1.png",
+      "alt": "EZO Izakaya светлый лого",
+      "height": "5.0rem"
+    },
+    {
+      "src": "data/img/restaurants/ezo/logos/logo-color-2.png",
+      "alt": "EZO Izakaya чёрный лого",
+      "height": "5.0rem"
+    }
+  ],
+  "metaTitle": "EZO Izakaya — японская изакая в Волынском переулке, СПб",
+  "gallery": [
+    {
+      "src": "data/img/restaurants/ezo/covers/raw/1.jpg",
+      "alt": "EZO Izakaya, Санкт-Петербург",
+      "span": 12
+    },
+    {
+      "src": "data/img/restaurants/ezo/covers/raw/2.jpg",
+      "alt": "EZO Izakaya, Санкт-Петербург",
+      "span": 6
+    }
+  ]
+}

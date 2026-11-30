@@ -121,15 +121,16 @@
         }} %}
       </div>
     {% endif %}
-    {% if buttons.booking is defined %}
+    {% set cardBookingPoint = r.bookingPoint | default(null) %}
+    {% set cardBookingLink = item.restaurant.bookingLink | default(null) %}
+    {% if buttons.booking is defined and (cardBookingPoint or cardBookingLink) %}
       {# bookingPoint ресторана превращает кнопку в виджет Remarked (assets/js/sections/booking.js);
-         без точки — прежнее поведение (bookingLink или неактивная кнопка) #}
-      {% set cardBookingPoint = r.bookingPoint | default(null) %}
+         без точки и ссылки кнопки нет — заведение без брони (например, партнёр) не предлагает её гостю #}
       <div class="card__subitem button-wrap">
         {% include 'components/button.twig' with {'item': {
           'class': buttons.booking.class ~ (cardBookingPoint ? ' widget__point__' ~ cardBookingPoint : ''),
           'title': buttons.booking.title,
-          'href': cardBookingPoint ? null : (item.restaurant.bookingLink | default(null))
+          'href': cardBookingPoint ? null : cardBookingLink
         }} %}
       </div>
     {% endif %}
