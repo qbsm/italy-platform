@@ -352,6 +352,13 @@
               },
               "items": [
                 {
+                  "title": "Ирония вкуса — новогоднее меню уже во всех ресторанах",
+                  "cover": "data/img/navigation/banners/banner-ironiya-vkusa.webp",
+                  "href": "https://italytouch.ru",
+                  "target": "_blank",
+                  "hideFrom": "2027-01-19"
+                },
+                {
                   "title": "Cooking Challenge Italy — конкурс для линейных поваров и кондитеров сообщества итали",
                   "cover": "data/img/navigation/banners/banner-cooking-challenge.webp",
                   "href": "https://clck.ru/3WeoZu",
