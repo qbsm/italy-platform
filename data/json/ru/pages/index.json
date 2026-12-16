@@ -353,7 +353,13 @@
               "items": [
                 {
                   "title": "МИР — кешбэк до 10% по премиальным картам до 31.12.2027",
-                  "cover": "data/img/navigation/banners/banner-mir-cashback.webp"
+                  "cover": "data/img/navigation/banners/banner-mir-cashback.webp",
+                  "hideOn": "mobile"
+                },
+                {
+                  "title": "МИР — кешбэк до 10% по премиальным картам до 31.12.2027",
+                  "cover": "data/img/navigation/banners/banner-mir-cashback-mobile.webp",
+                  "hideOn": "desktop"
                 },
                 {
                   "title": "Ирония вкуса — новогоднее меню уже во всех ресторанах",
