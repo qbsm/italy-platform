@@ -43,7 +43,6 @@
 ## Основные страницы
 
 - Главная: https://italycommunity.ru/
-- О группе: https://italycommunity.ru/about
 - Рестораны: https://italycommunity.ru/restaurants
 - Страница ресторана: https://italycommunity.ru/restaurants/{slug}
 - Контакты: https://italycommunity.ru/contacts

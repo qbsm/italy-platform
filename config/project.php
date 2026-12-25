@@ -12,6 +12,10 @@ return [
     'route_map' => [
         'restaurants' => 'restaurants-list',
         'events' => 'events-list',
+        // /about временно снята с сайта: адрес ведёт на несуществующий page_id и отдаёт 404,
+        // контент страницы сохранён в pages/about.json. Вернуть — удалить эту строку
+        // и вернуть 'about' в sitemap_pages.
+        'about' => 'about-hidden',
     ],
     'collections' => [
         'restaurants' => [
@@ -49,7 +53,6 @@ return [
     ],
     'sitemap_pages' => [
         'index',
-        'about',
         'contacts',
         'policy',
         'agree',

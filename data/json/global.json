@@ -26,7 +26,8 @@
         },
         {
           "title": "О нас",
-          "href": "/about"
+          "href": "/about",
+          "visible": false
         },
         {
           "title": "Программа лояльности",
