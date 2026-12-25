@@ -110,7 +110,7 @@
     {# Реквизиты не дублируем — они в подвале. Здесь только то, что интересно гостю. #}
     {% if _org.foundingDate is defined %}
       <div class="section__item contacts-hub__legal">
-        <p>Группа работает с {{ _org.foundingDate }} года. Основатели — {{ _org.founders | default([]) | join(' и ') }}.</p>
+        <p>Сообщество работает с {{ _org.foundingDate }} года. Основатели — {{ _org.founders | default([]) | join(' и ') }}.</p>
       </div>
     {% endif %}
 
