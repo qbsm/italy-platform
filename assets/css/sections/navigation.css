@@ -131,12 +131,42 @@
   background-position: center;
 }
 
-/* Мобильные слайды (data-hide-on="desktop") нарисованы почти квадратными, а с 768px карточка широкая:
-   вписываем картинку целиком, поля заливаем тёмным фоном макета */
-@media (--sm) {
-  .navigation [id="lotterySlider"] .swiper-slide[data-hide-on='desktop'] .card-slider__cover {
+/* Строка маркировки рекламы — только на телефоне, где текст в самой картинке нечитаем */
+.navigation .card-slider__marking {
+  display: none;
+}
+
+/* Телефон: слайд с mobileFit=contain — макет целиком по ширине, под ним строка маркировки;
+   высота блока прежняя, свободное место заливается чёрным, как края макета */
+@media (width < 768px) {
+  .navigation .swiper-slide--mobile-contain {
     background-color: #000;
+  }
+
+  .navigation .swiper-slide--mobile-contain .card-slider__link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 1.6rem;
+  }
+
+  .navigation .swiper-slide--mobile-contain .card-slider__cover {
+    flex: 0 0 auto;
+    height: auto;
+    aspect-ratio: 1400 / 470;
     background-size: contain;
+  }
+
+  .navigation .swiper-slide--mobile-contain .card-slider__marking {
+    display: block;
+    margin-top: 0.8rem;
+    padding-inline: 1.6rem;
+    font-size: 1.2rem;
+    line-height: 1.35;
+    color: rgb(255 255 255 / 85%);
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
   }
 }
 
