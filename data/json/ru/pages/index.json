@@ -358,6 +358,7 @@
                   "href": "https://vamprivet.ru/promo/mir-supreme/gastronomicheskoe-udovolstvie-s-premialnymi-produktami-ps-mir-16/",
                   "target": "_blank",
                   "showFrom": "2027-01-01",
+                  "delay": 10000,
                   "mobileFit": "contain",
                   "marking": "Реклама. Erid: 2W5zFHqBm2A. АО «Национальная система платежных карт»"
                 },
