@@ -136,8 +136,9 @@
   display: none;
 }
 
-/* Телефон: слайд с mobileFit=contain — макет целиком по ширине, под ним строка маркировки;
-   высота блока прежняя, свободное место заливается чёрным, как края макета */
+/* Телефон: слайд с mobileFit=contain — макет по всей ширине блока, под ним строка маркировки.
+   В файле баннера (1400×470) макет занимает центральные 1000×470, по бокам чёрные поля:
+   масштабируем картинку на 140% и обрезаем только эти поля. Содержимое по центру блока по вертикали, снизу отступ под пагинацию. */
 @media (width < 768px) {
   .navigation .swiper-slide--mobile-contain {
     background-color: #000;
@@ -147,19 +148,22 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-bottom: 1.6rem;
+    padding-bottom: 1.2rem;
+    color: #fff;
+    text-decoration: none;
   }
 
   .navigation .swiper-slide--mobile-contain .card-slider__cover {
     flex: 0 0 auto;
     height: auto;
-    aspect-ratio: 1400 / 470;
-    background-size: contain;
+    aspect-ratio: 1000 / 470;
+    background-size: 140% auto;
+    background-position: center;
   }
 
   .navigation .swiper-slide--mobile-contain .card-slider__marking {
     display: block;
-    margin-top: 0.8rem;
+    margin-top: 0.6rem;
     padding-inline: 1.6rem;
     font-size: 1.2rem;
     line-height: 1.35;
