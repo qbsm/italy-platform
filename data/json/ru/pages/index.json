@@ -357,7 +357,16 @@
                   "cover": "data/img/navigation/banners/banner-mir-supreme.webp",
                   "href": "https://vamprivet.ru/promo/mir-supreme/gastronomicheskoe-udovolstvie-s-premialnymi-produktami-ps-mir-16/",
                   "target": "_blank",
-                  "showFrom": "2027-01-01"
+                  "showFrom": "2027-01-01",
+                  "hideOn": "mobile"
+                },
+                {
+                  "title": "МИР — кешбэк до 10% по премиальным картам",
+                  "cover": "data/img/navigation/banners/banner-mir-supreme-mobile.webp",
+                  "href": "https://vamprivet.ru/promo/mir-supreme/gastronomicheskoe-udovolstvie-s-premialnymi-produktami-ps-mir-16/",
+                  "target": "_blank",
+                  "showFrom": "2027-01-01",
+                  "hideOn": "desktop"
                 },
                 {
                   "title": "Ирония вкуса — новогоднее меню уже во всех ресторанах",

@@ -131,6 +131,15 @@
   background-position: center;
 }
 
+/* Мобильные слайды (data-hide-on="desktop") нарисованы почти квадратными, а с 768px карточка широкая:
+   вписываем картинку целиком, поля заливаем тёмным фоном макета */
+@media (--sm) {
+  .navigation [id="lotterySlider"] .swiper-slide[data-hide-on='desktop'] .card-slider__cover {
+    background-color: #000;
+    background-size: contain;
+  }
+}
+
 .navigation .card-slider .swiper-pagination {
   z-index: 3;
   bottom: 1rem;
